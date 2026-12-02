@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nocturna Nails Studio - Carrito de reservas y servicios seleccionados." />
+    <meta name="author" content="Nocturna Nails Studio" />
+    <title>Tu Reserva | Nocturna Nails</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="../index.html" class="logo">Nocturna Nails</a>
+      </div>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#servicios">Servicios</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono" aria-label="Ver carrito de compras">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="barra-volver">
+        <a href="../index.html" class="btn-volver">← Volver al inicio</a>
+      </div>
+      <h1>Servicios Seleccionados</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+      <div id="acciones-carrito" class="acciones-carrito"></div>
+      <div id="resumen-carrito" class="resumen-carrito"></div>
+    </main>
+
+    <footer>
+      <p>Nocturna Nails Studio &copy; 2026</p>
+      <nav aria-label="Redes sociales">
+        <ul class="footer-list">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="../js/carrito.js" type="module"></script>
+  </body>
+</html>

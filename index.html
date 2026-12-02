@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nocturna Nails Studio: servicios de esmaltado semipermanente, kapping, uñas esculpidas y belleza de pies con diseños alternativos."
+    />
+    <meta
+      name="keywords"
+      content="manicura, uñas esculpidas, kapping, esmaltado semipermanente, nail art, belleza de pies"
+    />
+    <meta name="author" content="Nocturna Nails Studio" />
+    <title>Nocturna Nails | Studio & Nail Art</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="./index.html" class="logo">Nocturna Nails</a>
+      </div>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#resenas">Reseñas</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono" aria-label="Ver carrito de compras">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Diseños Alternativos &amp; Arte en tus Manos</h1>
+        <p class="parrafo">
+          Estilos diferentes, estructuras impecables y nail art de autor pensado para destacar tu identidad.
+        </p>
+      </section>
+
+      <section id="servicios" class="productos-home">
+        <h2>Nuestros Servicios</h2>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas"></div>
+      </section>
+
+      <section id="resenas" class="seccion-resenas">
+        <h2>Lo que dicen nuestras clientas</h2>
+        <div class="grid-resenas">
+          <article class="card-resena">
+            <p class="estrellas">★★★★★</p>
+            <p>"Me hice esculpidas con diseño alternativo y me duraron intactas más de 3 semanas. El ambiente del estudio es increíble."</p>
+            <span>— Camila R.</span>
+          </article>
+          <article class="card-resena">
+            <p class="estrellas">★★★★★</p>
+            <p>"El kapping me salvó las uñas naturales. Súper prolijas con las cutículas y tienen tonos violetas y negros hermosos."</p>
+            <span>— Valentina M.</span>
+          </article>
+          <article class="card-resena">
+            <p class="estrellas">★★★★★</p>
+            <p>"Excelente atención desde que reservás el turno. Hice combo de manos semi y belleza de pies, un 10 absoluto."</p>
+            <span>— Sofía L.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion-multimedia">
+        <h2>Conocé nuestro espacio</h2>
+        <div class="contenedor-mapa">
+          <iframe
+            title="Ubicación de Nocturna Nails Studio"
+            src="https://google.com"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nocturna Nails Studio &copy; 2026</p>
+      <nav aria-label="Redes sociales">
+        <ul class="footer-list">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>

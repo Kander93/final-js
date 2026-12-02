@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nocturna Nails Studio - Turnos, reserva de servicios y atención personalizada." />
+    <meta name="author" content="Nocturna Nails Studio" />
+    <title>Turnos y Contacto | Nocturna Nails</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="../index.html" class="logo">Nocturna Nails</a>
+      </div>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#servicios">Servicios</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono" aria-label="Ver carrito de compras">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="barra-volver">
+        <a href="../index.html" class="btn-volver">← Volver al inicio</a>
+      </div>
+      <section class="seccion-contacto">
+        <h1 class="titulo-contacto">Consultas y Turnos</h1>
+        <form id="form-contacto" class="form">
+          <div class="campo-form">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+          <div class="campo-form">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="campo-form">
+            <label for="mensaje">Contanos qué diseño alternativo o turno buscás</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+          </div>
+          <button type="submit" class="btn">Enviar consulta</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nocturna Nails Studio &copy; 2026</p>
+      <nav aria-label="Redes sociales">
+        <ul class="footer-list">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="../js/contacto.js" type="module"></script>
+  </body>
+</html>

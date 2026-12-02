@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "nombre": "Esmaltado Semipermanente",
+    "precio": 12000,
+    "img": "img/semi.jpg",
+    "duracion": "60 min",
+    "descripcion": "Preparación completa de cutículas, limado estructural y esmaltado semipermanente de alta duración con brillo espejo o acabado matte. Incluye nail art minimalista o diseños alternativos a elección."
+  },
+  {
+    "id": "2",
+    "nombre": "Kapping Gel / Acrílico",
+    "precio": 15000,
+    "img": "img/kapping.jpg",
+    "duracion": "75 min",
+    "descripcion": "Baño protector de gel o acrílico sobre el largo de tu uña natural para evitar quiebres y acompañarla en su crecimiento. Finalizado con esmaltado semipermanente y diseños exclusivos."
+  },
+  {
+    "id": "3",
+    "nombre": "Uñas Esculpidas",
+    "precio": 20000,
+    "img": "img/esculpidas.jpg",
+    "duracion": "120 min",
+    "descripcion": "Extensión y construcción de uñas desde cero en formato almendra, coffin, stiletto o cuadrada. Ideal para lograr el largo deseado con resistencia extrema y arte personalizado."
+  },
+  {
+    "id": "4",
+    "nombre": "Belleza de Pies",
+    "precio": 11000,
+    "img": "img/pies.jpg",
+    "duracion": "50 min",
+    "descripcion": "Limpieza profunda, exfoliación revitalizante, trabajo de cutículas, limado prolijo y esmaltado semipermanente de larga duración para pies impecables."
+  }
+]
